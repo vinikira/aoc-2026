@@ -1,4 +1,4 @@
-local h = require("../helpers")
+local h = require("helpers")
 
 local function solution(input)
     local lines = h.split_lines(input)
