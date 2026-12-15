@@ -51,7 +51,7 @@ local function solution2(input)
     return solution1(new_instruction_str)
 end
 
-function main()
+local function main()
     local input_file_path = arg[1]
 
     if not input_file_path then
